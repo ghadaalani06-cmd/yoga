@@ -1,24 +1,29 @@
-# Still — Wellness platform prototype
+# Still — Wellness marketplace & studio portal prototype
 
-A responsive, static wellness class-library concept built for the yoga studio partnership discussion.
+Still is a responsive frontend prototype for a Dubai-first wellness platform combining:
+- A consumer-facing discovery experience for yoga, Pilates, meditation and wellness studios.
+- A founding-studio listing and sample class timetable.
+- A demo customer booking flow and "My bookings" view.
+- A studio-owner dashboard preview with a sample class editor.
+- Illustrative partner subscription tiers.
+- An online class library linking to original YouTube videos.
 
 ## Run locally
 Open `index.html` in a browser, or serve the folder with any static web server.
 
-## Included
-- Responsive wellness landing page and class library
-- Yoga and meditation sample classes from their original YouTube channels
-- Category filters and search
-- Saved classes (browser localStorage)
-- Modal YouTube player with direct source links
+## Demo behaviour
+The prototype stores sample classes and demo reservations in the visitor's browser using localStorage. It does not send bookings to a studio, process payments, create real customer accounts, or provide secure owner authentication. Data is local to one browser/device and can be cleared by clearing that browser's site data.
 
-## Video verification
-The following video IDs were confirmed in YouTube search results on 16 December 2026:
-- `v7AYKMP6rOE` — Yoga With Adriene, *Yoga For Complete Beginners*
-- `vNyJuQuuMC8` — Yoga With Adriene, *20-Minute Yoga For Beginners*
-- `uiSySV2dtyY` — The Honest Guys, *10 Minute Mindfulness Meditation*
+## Before a real launch
+1. Confirm the founding studio's name, address, brand assets, instructors, timetable, prices, class capacity and cancellation policy.
+2. Add a secure backend and database for studios, users, classes, bookings, memberships and payments.
+3. Implement authentication and role-based access for customers and studio owners.
+4. Integrate a payment provider that supports the UAE and configure refunds, receipts and payment reconciliation.
+5. Add booking capacity enforcement, waitlists, cancellation rules, notifications and audit logs.
+6. Review UAE privacy, consumer, tax and business requirements before accepting customers or payments.
 
-The additional meditation sample `VPIvW1F6T08` is listed by a third-party YouTube video index. YouTube playback/embedding can still be blocked by regional availability, age restrictions, or creator embed settings; the player includes an "Open original on YouTube" fallback.
+## YouTube samples
+The online class library links to the original creators on YouTube; Still does not host or own those videos. YouTube availability and playback may vary by region or creator settings.
 
-## Notes
-This is a frontend concept demo. It does not include accounts, payments, bookings, instructor uploads, or a backend. Sample videos remain owned by their respective creators and are embedded rather than copied.
+## Important
+This is an early-stage frontend demonstration, not production booking software. Do not enter real customer personal information or rely on it for live studio operations.
