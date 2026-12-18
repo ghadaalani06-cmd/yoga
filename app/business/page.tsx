@@ -1,0 +1,5 @@
+import { requireBusinessMember } from "@/lib/auth/guards";
+export default async function BusinessPage() {
+ const {user,membership}=await requireBusinessMember();
+ return <main className="portal-shell"><nav className="portal-nav"><a className="brand-mark" href="/">still<span>.</span></a><span>STUDIO WORKSPACE</span></nav><section className="portal-content"><p className="eyebrow">BUSINESS PORTAL / {membership.role.toUpperCase()}</p><h1>Run your studio beautifully.</h1><p className="auth-subtitle">{user.email} · Organization {membership.organization_id.slice(0,8)}</p><div className="portal-grid"><article className="portal-tile"><span>01 / TIMETABLE</span><h2>Class schedule</h2><p>Create, edit and publish classes, times, capacity and instructors.</p><a href="/business/schedule">Manage schedule →</a></article><article className="portal-tile"><span>02 / COMMUNITY</span><h2>Bookings & clients</h2><p>See reservations, attendance and customer details.</p></article><article className="portal-tile"><span>03 / STUDIO</span><h2>Locations & team</h2><p>Manage your locations, services and staff permissions.</p></article></div></section></main>;
+}
