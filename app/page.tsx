@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Activity, ArrowRight, CalendarDays, Check, ChevronDown, Clock3, Compass, Dumbbell, Heart, LayoutDashboard, MapPin, Menu, Search, Sparkles, Users, X } from "lucide-react";
+import { Activity, ArrowRight, CalendarDays, Check, ChevronDown, Clock3, Compass, Heart, LayoutDashboard, MapPin, Menu, Search, Sparkles, Users, X } from "lucide-react";
 
 type Session = { id: number; title: string; category: string; studio: string; area: string; instructor: string; day: string; time: string; duration: number; price: number; spots: number; tone: string; icon: string };
 const initialSessions: Session[] = [
