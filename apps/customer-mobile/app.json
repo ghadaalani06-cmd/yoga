@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Still",
+    "slug": "still-wellness",
+    "scheme": "still",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.still.wellness" },
+    "android": { "package": "com.still.wellness" }
+  }
+}
