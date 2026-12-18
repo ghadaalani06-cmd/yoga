@@ -1,0 +1,9 @@
+import { requirePlatformAdmin } from "@/lib/auth/guards";
+import { createSupabaseServerClient } from "@/lib/supabase/server";
+export default async function AdminPage() {
+ await requirePlatformAdmin();
+ const supabase=await createSupabaseServerClient();
+ const {count:businessCount}=await supabase.from("organizations").select("*",{count:"exact",head:true});
+ const {count:customerCount}=await supabase.from("profiles").select("*",{count:"exact",head:true});
+ return <main className="portal-shell admin-shell"><nav className="portal-nav"><a className="brand-mark" href="/">still<span>.</span></a><span>PLATFORM OWNER / PRIVATE</span></nav><section className="portal-content"><p className="eyebrow">CONTROL ROOM</p><h1>The whole platform. At a glance.</h1><p className="auth-subtitle">Your private owner workspace.</p><div className="metric-grid"><article><span>BUSINESSES</span><strong>{businessCount ?? "—"}</strong></article><article><span>REGISTERED PROFILES</span><strong>{customerCount ?? "—"}</strong></article><article><span>REGION</span><strong>UAE</strong></article><article><span>DEFAULT CURRENCY</span><strong>AED</strong></article></div><div className="portal-grid"><article className="portal-tile"><span>01 / SUPPLY</span><h2>Business accounts</h2><p>Review and manage businesses across the platform.</p></article><article className="portal-tile"><span>02 / MEMBERS</span><h2>Customer accounts</h2><p>Monitor profiles, memberships and platform access.</p></article><article className="portal-tile"><span>03 / COMMERCE</span><h2>Revenue & subscriptions</h2><p>Platform plans, fees, payments and financial reporting.</p></article><article className="portal-tile"><span>04 / GOVERNANCE</span><h2>Platform settings</h2><p>Manage access, policies and operational configuration.</p></article></div></section></main>;
+}
