@@ -1,0 +1,5 @@
+import { requireCustomer } from "@/lib/auth/guards";
+export default async function CustomerPage() {
+ const user=await requireCustomer();
+ return <main className="portal-shell"><nav className="portal-nav"><a className="brand-mark" href="/">still<span>.</span></a><span>MEMBER SPACE</span></nav><section className="portal-content"><p className="eyebrow">YOUR STILL</p><h1>Your wellness, in one place.</h1><p className="auth-subtitle">{user.email}</p><div className="portal-grid"><article className="portal-tile"><span>01 / DISCOVER</span><h2>Find your next class</h2><p>Explore studios, teachers and experiences across the UAE.</p></article><article className="portal-tile"><span>02 / BOOKINGS</span><h2>Your reservations</h2><p>Your upcoming classes and booking history will appear here.</p></article><article className="portal-tile"><span>03 / MEMBERSHIP</span><h2>Your passes</h2><p>Manage your packages and memberships in one place.</p></article></div></section></main>;
+}
